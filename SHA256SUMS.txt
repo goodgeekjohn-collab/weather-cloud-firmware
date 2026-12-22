@@ -1,0 +1,2 @@
+20a4a23c01cc4f66f1446d875e3caed80dd01d62b27413a0b6ddb1b2a8640657  releases/WC2_v2.9.1.ino.bin
+0bc9fb71021affcd3ba2e4a64c7b3316b2cf6cce6ce2365eb95696deb305fe65  latest.json
