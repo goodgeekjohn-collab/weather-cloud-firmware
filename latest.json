@@ -1,7 +1,7 @@
 {
-  "version": "2.9.3",
-  "url": "https://raw.githubusercontent.com/goodgeekjohn-collab/weather-cloud-firmware/main/releases/WC2_v2.9.3.ino.bin",
-  "sha256": "1145245fc8c401849c248a8039cd4275d27cfa5ee89aaa4081846c0b0ed8c3aa",
-  "notes": "Same as v2.9.2 Change 133 with a new version number for the auto-update test. Bass Horizon steady-bassline fix, /maker Custom Animation Studio with footer Maker hint, fix for settings (Dance, sunrise/sunset rest) reading as defaults at boot, and July 4 fireworks previews with a 4 s dark pause (real July 4 night keeps 20 s).",
-  "size": 1517472
+  "version": "2.9.4",
+  "url": "https://raw.githubusercontent.com/goodgeekjohn-collab/weather-cloud-firmware/main/releases/WC2_v2.9.4.ino.bin",
+  "sha256": "8ace7f2ca47b12ea33c144b1d67e7cb859f2e2a436766fe3ec697578ad12ed7a",
+  "notes": "Birthday rainbow: on a birthday the full Rainbow moving plays for 5 minutes from sunrise and 5 minutes from sunset, then the running mode comes back. Birthday disco bursts removed. Sparkles and the day-before pulse stay.",
+  "size": 1518336
 }
